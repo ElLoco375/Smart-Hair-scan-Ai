@@ -2,6 +2,9 @@
 from pathlib import Path
 from PIL import Image
 import streamlit as st
+import os
+
+os.environ["OPENCV_IO_ENABLE_OPENEXR"] = "0"
 
 MODEL_PATH = Path(__file__).with_name("best.pt")
 
